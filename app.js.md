@@ -1,12 +1,11 @@
 # Codigo del lado del servidor
-
 ***
 
-   var express = require('express');
-   var app = express();                        
-   var http = require('http').Server(app);   
-   var io = require('socket.io')(http);      
-   process.setMaxListeners( 0 );           
+     var express = require('express');  
+     var app = express();                            
+     var http = require('http').Server(app);     
+     var io = require('socket.io')(http);        
+     process.setMaxListeners( 0 );             
 
   // send the index page if you get a request for / :
   app.get('/', sendIndex);
