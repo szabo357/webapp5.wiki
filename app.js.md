@@ -1,12 +1,12 @@
 
-   var express = require('express');           // include express.js
-   var app = express();                        // make an instance of express.js
-   var http = require('http').Server(app);     // include http and make a server instance with the express instance
-   var io = require('socket.io')(http);       // include socket.io and make a socket server instance with the http instance
-   process.setMaxListeners( 0 );               // Thanks Richard Siwady for this awesome solution for eventListener bug.
+   var express = require('express');
+   var app = express();                        
+   var http = require('http').Server(app);   
+   var io = require('socket.io')(http);      
+   process.setMaxListeners( 0 );           
 
-// send the index page if you get a request for / :
-app.get('/', sendIndex);
+  // send the index page if you get a request for / :
+  app.get('/', sendIndex);
 
 app.use(express.static(__dirname + '/frontend'));
 
